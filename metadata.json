@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Tech Studio",
+  "description": "Premium IT and Software Engineering Agency specializing in Data Analytics, SaaS, Cloud, Agentic AI, HMI, and Cross-Platform Mobile Applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
